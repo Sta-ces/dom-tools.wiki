@@ -48,6 +48,8 @@ The tools are designed to simplify DOM manipulation and enhance JavaScript funct
   ```javascript
   let firstParagraph = getQuery('p');
   console.log(firstParagraph.textContent);
+  let paragraphChild = firstParagraph.getQuery('span');
+  console.log(paragraphChild.textContent);
   ```
 
 #### `getQueries(query, toArray = false)`
@@ -97,6 +99,8 @@ The tools are designed to simplify DOM manipulation and enhance JavaScript funct
 - **Example**:
   ```javascript
   getQuery('#my-button').action('click', () => console.log('Button clicked!'));
+  // or
+  action('load', () => console.log('Window loaded!'));
   ```
 
 #### `click(callback, options = false)`
